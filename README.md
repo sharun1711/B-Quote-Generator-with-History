@@ -1,6 +1,6 @@
 # Quote Generator with History
 
-Live app: https://YOUR-APP-URL-HERE
+Live app: https://b-quote-generator-with-history.onrender.com
 
 ## What it does
 Fetches random quotes (and a quote of the day) from a public API, lets you save favorites to a database, shows your favorites history, and copies any quote to the clipboard.
