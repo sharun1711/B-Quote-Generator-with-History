@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quote Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>💬 Quote Generator</h1>
+    <section class="quote-box">
+      <blockquote id="quote-text">Loading a quote...</blockquote>
+      <p id="quote-author" class="author"></p>
+      <div class="actions">
+        <button id="new-btn">New quote</button>
+        <button id="today-btn" class="secondary">Quote of the day</button>
+        <button id="fav-btn" class="secondary">♥ Save</button>
+        <button id="copy-btn" class="secondary">Copy</button>
+      </div>
+      <p id="status" role="status"></p>
+    </section>
+    <section>
+      <h2>Favorites history</h2>
+      <ul id="favorites"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

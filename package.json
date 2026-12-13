@@ -1,0 +1,9 @@
+{
+  "name": "quote-generator",
+  "version": "1.0.0",
+  "description": "Random quote generator with favorites history (Express + SQLite + vanilla JS)",
+  "main": "server/index.js",
+  "scripts": { "start": "node server/index.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "better-sqlite3": "^12.0.0", "express": "^4.19.2" }
+}
